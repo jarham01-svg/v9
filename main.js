@@ -1,7 +1,7 @@
 // play live clips only while on screen; one with sound at a time
-const vids=[...document.querySelectorAll('.video-grid video')];
+const vids=[...document.querySelectorAll('.video-grid video, .hero video')];
 const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{threshold:.4});
-vids.forEach(v=>io.observe(v));
+vids.filter(v=>!v.closest('.hero')).forEach(v=>io.observe(v));
 document.querySelectorAll('.sound').forEach(b=>{
   b.addEventListener('click',()=>{
     const v=b.parentElement.querySelector('video');const on=v.muted;

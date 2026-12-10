@@ -8,7 +8,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'Spectral',Georgia,serif;
-  background-image:repeating-linear-gradient(transparent 0 31px,rgba(30,27,24,.05) 31px 32px)}
+}
 img,video{display:block;max-width:100%}
 a{color:var(--accent)}a:hover{color:#4f2532}
 .hand{font-family:'Nanum Pen Script',cursive;font-weight:400}
@@ -106,3 +106,21 @@ footer .hand{font-size:26px;color:var(--accent)}
   .top nav{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:16px;white-space:nowrap}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.roles{font-family:'Courier Prime',monospace;font-size:clamp(15px,1.6vw,18px);letter-spacing:.04em;margin:0 0 20px;color:var(--ink)}
+.roles span{color:var(--accent);padding:0 6px}
+.hero .tape-frame figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.hero .tape-frame figcaption a{font-family:'Courier Prime',monospace;font-size:13px}
+.quote-lyric.hand{font-size:30px;line-height:1.1;color:var(--accent);font-style:normal}
+.ic{width:18px;height:18px;fill:currentColor;vertical-align:-4px;margin-right:8px}
+.links a,.button{display:inline-flex;align-items:center}
+.played{padding-top:56px}
+.played .label{margin-top:8px}
+.logo-wall{list-style:none;margin:8px 0 40px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.logo-wall li{background:#fffaf2;border:1.5px solid var(--ink);min-height:110px;display:flex;align-items:center;justify-content:center;padding:18px;box-shadow:4px 4px 0 rgba(30,27,24,.1)}
+.logo-wall img{height:64px;width:auto;max-width:100%;object-fit:contain}
+.logo-wall .word{flex-direction:column;text-align:center;font-family:'Spectral',serif;font-weight:600;font-size:19px;line-height:1.2}
+.logo-wall .word small{display:block;font-family:'Courier Prime',monospace;font-weight:400;font-size:12px;color:var(--muted);margin-top:6px}
+blockquote.card{border-left:1.5px solid var(--ink);padding:24px 28px}
+.two-col>.card{align-self:flex-start}
+@media (max-width:820px){.logo-wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
