@@ -1,0 +1,108 @@
+@font-face{font-family:'Nanum Pen Script';src:url(fonts/nanum-pen-script-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Spectral';src:url(fonts/spectral-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Spectral';src:url(fonts/spectral-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Spectral';src:url(fonts/spectral-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Courier Prime';src:url(fonts/courier-prime-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Courier Prime';src:url(fonts/courier-prime-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--paper:#F2ECE0;--ink:#1E1B18;--ink2:#2E2A25;--muted:#5A534B;--accent:#7A3B4E;--tape:rgba(214,200,170,.8)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'Spectral',Georgia,serif;
+  background-image:repeating-linear-gradient(transparent 0 31px,rgba(30,27,24,.05) 31px 32px)}
+img,video{display:block;max-width:100%}
+a{color:var(--accent)}a:hover{color:#4f2532}
+.hand{font-family:'Nanum Pen Script',cursive;font-weight:400}
+.label{font-family:'Courier Prime',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.small{font-family:'Courier Prime',monospace;font-size:13px;color:var(--muted)}
+.top{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  padding:12px clamp(16px,4vw,48px);background:rgba(242,236,224,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(30,27,24,.15)}
+.top .name{font-size:32px;color:var(--ink);text-decoration:none;line-height:1}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-family:'Courier Prime',monospace;font-size:14px}
+.top nav a{color:var(--ink2);text-decoration:none;padding:6px 0}.top nav a:hover{color:var(--accent)}
+main{max-width:1160px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.block{padding:72px 0;border-top:1px solid rgba(30,27,24,.2)}
+h2.hand{font-size:clamp(48px,7vw,76px);line-height:1;margin:0 0 24px}
+.tilt-l{transform:rotate(-1.6deg)}.tilt-r{transform:rotate(1.6deg)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:56px 0 64px}
+.hero-text{flex:1 1 420px;min-width:0}
+.hero h1{font-size:clamp(76px,12vw,150px);line-height:.85;margin:0 0 20px}
+.lede{font-size:clamp(18px,2vw,22px);max-width:30ch;color:var(--ink2);margin:0 0 28px}
+.ep-chip{display:inline-flex;flex-direction:column;padding:12px 18px;border:1.5px solid var(--ink);text-decoration:none;color:var(--ink);background:#fff8}
+.ep-chip .hand{font-size:34px;line-height:1;color:var(--accent)}
+.ep-chip span:last-child{font-family:'Courier Prime',monospace;font-size:13px}
+.ep-chip:hover{background:#fff}
+.tape-frame{position:relative;margin:0;background:#fff;padding:12px 12px 14px;box-shadow:0 8px 24px rgba(30,27,24,.18)}
+.tape-frame video{width:100%;height:100%;object-fit:cover;background:#111}
+.tape-frame figcaption{font-size:26px;color:var(--ink2);padding-top:8px;line-height:1.05}
+.tape{position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:var(--tape);transform:rotate(-3deg);z-index:2}
+.hero-video{flex:0 1 380px;width:100%;max-width:380px}
+.hero-video video{aspect-ratio:9/16}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:0 0 64px}
+.stats div{border-top:1.5px solid var(--ink);padding-top:10px;display:flex;flex-direction:column}
+.stats b{font-size:clamp(36px,5vw,56px);line-height:1;font-weight:600}
+.stats span{font-family:'Courier Prime',monospace;font-size:13px;color:var(--ink2)}
+/* music */
+.ep{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;margin-bottom:56px}
+.polaroid{margin:0;background:#fff;padding:12px 12px 16px;box-shadow:0 6px 18px rgba(30,27,24,.16)}
+.ep .polaroid{flex:0 1 380px;width:100%}
+.ep-text{flex:1 1 360px;min-width:0}
+.ep-text h2{margin-bottom:4px}
+.meta{font-family:'Courier Prime',monospace;font-size:14px;margin:0 0 16px}
+.tracks{font-size:20px;line-height:1.8;margin:0 0 16px;padding-left:26px}
+.quote-lyric{font-style:italic;color:var(--ink2)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.links a,.button{display:inline-block;font-family:'Courier Prime',monospace;font-size:14px;padding:12px 16px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;min-height:44px}
+.links a:hover,.button:hover{background:var(--ink);color:var(--paper)}
+.button.ghost{margin-top:32px}
+.two-col{display:flex;flex-wrap:wrap;gap:48px}.two-col>div{flex:1 1 340px;min-width:0}
+.dotted{list-style:none;margin:0 0 8px;padding:0}
+.dotted li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dotted #8A8278;padding:6px 0}
+.plain{list-style:none;margin:0 0 16px;padding:0}.plain li{padding:4px 0}
+.note{font-size:30px;line-height:1.05;color:var(--accent);margin:24px 0 0}
+/* live */
+.video-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px 32px;margin:16px 0 56px;align-items:start}
+.video-grid .wide{grid-column:span 7}.video-grid .wide video{aspect-ratio:16/9}
+.video-grid .tall{grid-column:span 5}.video-grid .tall video{aspect-ratio:9/16;max-height:560px}
+.video-grid .square{grid-column:span 7}.video-grid .square video{aspect-ratio:4/3}
+.sound{position:absolute;right:22px;top:22px;font-family:'Courier Prime',monospace;font-size:13px;background:rgba(242,236,224,.92);color:var(--ink);border:1px solid var(--ink);padding:10px 12px;cursor:pointer;min-height:44px}
+.sound[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.live-info p{margin:0 0 24px}
+.card{background:#fffaf2;border:1.5px solid var(--ink);padding:28px;box-shadow:6px 6px 0 rgba(30,27,24,.12)}
+/* reels */
+.intro{max-width:46ch;margin:0 0 32px}
+.reel-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.reel-grid img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.reel-grid figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-top:8px}
+.reel-grid .hand{font-size:24px;color:var(--accent);line-height:1}
+.reel-grid b{font-family:'Courier Prime',monospace;font-size:14px}
+/* writing */
+.writing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.writing>.label,.writing>h2{grid-column:1/-1}
+.page{background:#fffaf2;padding:32px 36px;box-shadow:0 6px 18px rgba(30,27,24,.12);
+  background-image:repeating-linear-gradient(transparent 0 29px,rgba(122,59,78,.12) 29px 30px);line-height:30px}
+.page h3{font-size:40px;line-height:1;margin:0 0 12px;color:var(--accent)}
+.page p{margin:0 0 30px}
+.page summary{font-family:'Courier Prime',monospace;font-size:14px;cursor:pointer;color:var(--accent);min-height:44px;display:flex;align-items:center}
+/* about */
+.about-grid{display:flex;flex-wrap:wrap;gap:48px;margin-bottom:48px}.about-grid>div:first-child{flex:1 1 440px;min-width:0}
+.photo-stack{flex:0 1 340px;position:relative;width:100%}
+.photo-stack .small-pol{width:58%;margin:-60px 0 0 auto;position:relative}
+blockquote{margin:32px 0 0;padding-left:20px;border-left:2px solid var(--accent)}
+blockquote p{font-style:italic;font-size:20px;margin:0}
+cite{font-family:'Courier Prime',monospace;font-size:13px;font-style:normal;color:var(--muted)}
+.press{list-style:none;padding:0;margin:0}.press li{padding:8px 0;border-bottom:1px dotted #8A8278}
+/* contact */
+.contact{text-align:left}.contact .big{font-size:clamp(22px,3vw,32px);margin:6px 0}
+footer{max-width:1160px;margin:0 auto;padding:32px clamp(16px,4vw,48px) 48px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:'Courier Prime',monospace;font-size:13px;color:var(--muted)}
+footer .hand{font-size:26px;color:var(--accent)}
+@media (max-width:820px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .video-grid{grid-template-columns:1fr}.video-grid>*{grid-column:auto!important}
+  .reel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .writing{grid-template-columns:1fr}
+  .tilt-l,.tilt-r{transform:none}
+  .top nav{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:16px;white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
